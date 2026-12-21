@@ -1,0 +1,311 @@
+{
+  "specification": {
+    "tasks": [
+      "gex2adt",
+      "adt2gex",
+      "gex2atac",
+      "atac2gex"
+    ],
+    "mode": "joint",
+    "metric": "mean_pearson_per_cell",
+    "direction": "max",
+    "budget": 3,
+    "tolerance": "0.001",
+    "delta": "0.000049"
+  },
+  "replay": false,
+  "results": [
+    {
+      "tasks": [
+        "gex2adt",
+        "adt2gex",
+        "gex2atac",
+        "atac2gex"
+      ],
+      "eligible": [
+        "cellmapper_linear|cellmapper-cca",
+        "cellmapper_linear|cellmapper-pca",
+        "cellmapper_linear|cellmapper-pca-hvg",
+        "cellmapper_linear|cellmapper-pca-hvg-gauss",
+        "cellmapper_scvi|cellmapper_gauss_all_genes",
+        "cellmapper_scvi|cellmapper_hnoca_all_genes",
+        "knnr_py",
+        "knnr_r",
+        "lm",
+        "novel",
+        "ss_opm"
+      ],
+      "excluded_for_coverage": {},
+      "sampling_stability": "unknown",
+      "deployment_recommendation": null,
+      "state": "conditional_audit_only",
+      "deployment_stop": "requires_target_evidence_and_practical_margin",
+      "score_precision": "bounded_perturbation",
+      "leaders": {
+        "cellmapper_linear|cellmapper-cca": {
+          "gap": "-34258209/3940780000",
+          "classification": "excluded",
+          "precision": "certified",
+          "witness": [
+            "0",
+            "825547/985195",
+            "33634/985195",
+            "126014/985195"
+          ],
+          "rival_mixture": {
+            "knnr_py": "3870/197039",
+            "novel": "89205/197039",
+            "ss_opm": "103964/197039"
+          },
+          "possible_within_tolerance": false,
+          "near_precision": "certified_fail"
+        },
+        "cellmapper_linear|cellmapper-pca": {
+          "gap": "-31822211/4925975000",
+          "classification": "excluded",
+          "precision": "certified",
+          "witness": [
+            "0",
+            "825547/985195",
+            "33634/985195",
+            "126014/985195"
+          ],
+          "rival_mixture": {
+            "knnr_py": "102583/985195",
+            "novel": "339964/985195",
+            "ss_opm": "542648/985195"
+          },
+          "possible_within_tolerance": false,
+          "near_precision": "certified_fail"
+        },
+        "cellmapper_linear|cellmapper-pca-hvg": {
+          "gap": "-7447/2670000",
+          "classification": "excluded",
+          "precision": "certified",
+          "witness": [
+            "0",
+            "65/267",
+            "202/267",
+            "0"
+          ],
+          "rival_mixture": {
+            "novel": "5/267",
+            "ss_opm": "262/267"
+          },
+          "possible_within_tolerance": false,
+          "near_precision": "certified_fail"
+        },
+        "cellmapper_linear|cellmapper-pca-hvg-gauss": {
+          "gap": "-118569/17060000",
+          "classification": "excluded",
+          "precision": "certified",
+          "witness": [
+            "202/853",
+            "651/853",
+            "0",
+            "0"
+          ],
+          "rival_mixture": {
+            "novel": "777/853",
+            "ss_opm": "76/853"
+          },
+          "possible_within_tolerance": false,
+          "near_precision": "certified_fail"
+        },
+        "cellmapper_scvi|cellmapper_gauss_all_genes": {
+          "gap": "4577/11370000",
+          "classification": "unique_possible",
+          "precision": "certified",
+          "witness": [
+            "0",
+            "1007/1137",
+            "0",
+            "130/1137"
+          ],
+          "rival_mixture": {
+            "knnr_py": "1015/1137",
+            "novel": "122/1137"
+          },
+          "possible_within_tolerance": true,
+          "near_precision": "certified_pass"
+        },
+        "cellmapper_scvi|cellmapper_hnoca_all_genes": {
+          "gap": "-8810809/9851950000",
+          "classification": "excluded",
+          "precision": "certified",
+          "witness": [
+            "0",
+            "825547/985195",
+            "33634/985195",
+            "126014/985195"
+          ],
+          "rival_mixture": {
+            "knnr_py": "181571/985195",
+            "novel": "422448/985195",
+            "ss_opm": "381176/985195"
+          },
+          "possible_within_tolerance": true,
+          "near_precision": "certified_pass"
+        },
+        "knnr_py": {
+          "gap": "1592103/13778770000",
+          "classification": "unique_possible",
+          "precision": "certified",
+          "witness": [
+            "0",
+            "1158607/1377877",
+            "1454/47513",
+            "177104/1377877"
+          ],
+          "rival_mixture": {
+            "cellmapper_scvi|cellmapper_gauss_all_genes": "985195/1377877",
+            "novel": "16904/1377877",
+            "ss_opm": "375778/1377877"
+          },
+          "possible_within_tolerance": true,
+          "near_precision": "certified_pass"
+        },
+        "knnr_r": {
+          "gap": "-1/80",
+          "classification": "excluded",
+          "precision": "certified",
+          "witness": [
+            "0",
+            "1",
+            "0",
+            "0"
+          ],
+          "rival_mixture": {
+            "novel": "1"
+          },
+          "possible_within_tolerance": false,
+          "near_precision": "certified_fail"
+        },
+        "lm": {
+          "gap": "-33542591/3940780000",
+          "classification": "excluded",
+          "precision": "certified",
+          "witness": [
+            "0",
+            "825547/985195",
+            "33634/985195",
+            "126014/985195"
+          ],
+          "rival_mixture": {
+            "knnr_py": "43151/197039",
+            "novel": "91170/197039",
+            "ss_opm": "62718/197039"
+          },
+          "possible_within_tolerance": false,
+          "near_precision": "certified_fail"
+        },
+        "novel": {
+          "gap": "4028409/544868750",
+          "classification": "unique_possible",
+          "precision": "certified",
+          "witness": [
+            "20587/435895",
+            "392703/435895",
+            "4521/87179",
+            "0"
+          ],
+          "rival_mixture": {
+            "cellmapper_scvi|cellmapper_hnoca_all_genes": "208531/435895",
+            "knnr_py": "90232/435895",
+            "ss_opm": "137132/435895"
+          },
+          "possible_within_tolerance": true,
+          "near_precision": "certified_pass"
+        },
+        "ss_opm": {
+          "gap": "671229/20380000",
+          "classification": "unique_possible",
+          "precision": "certified",
+          "witness": [
+            "1007/1019",
+            "0",
+            "0",
+            "12/1019"
+          ],
+          "rival_mixture": {
+            "knnr_py": "655/1019",
+            "novel": "364/1019"
+          },
+          "possible_within_tolerance": true,
+          "near_precision": "certified_pass"
+        }
+      },
+      "all_possible_near": [
+        "cellmapper_scvi|cellmapper_gauss_all_genes",
+        "cellmapper_scvi|cellmapper_hnoca_all_genes",
+        "knnr_py",
+        "novel",
+        "ss_opm"
+      ],
+      "all_near_precision": "certified",
+      "all_near_fits_budget_on_stored_scores": false,
+      "sizes": [
+        {
+          "k": 1,
+          "checked": 11,
+          "optimum_count": 1,
+          "menu": [
+            "ss_opm"
+          ],
+          "worst_retention_loss": "101/10000",
+          "precision": "certified_fail",
+          "qualifying": 0,
+          "stored_pass": false,
+          "sufficient_radius": "91/20000",
+          "radius_operator": "<",
+          "guaranteed_loss_interval": [
+            "5001/500000",
+            "5099/500000"
+          ]
+        },
+        {
+          "k": 2,
+          "checked": 55,
+          "optimum_count": 1,
+          "menu": [
+            "novel",
+            "ss_opm"
+          ],
+          "worst_retention_loss": "727/520000",
+          "precision": "certified_fail",
+          "qualifying": 0,
+          "stored_pass": false,
+          "sufficient_radius": "207/1040000",
+          "radius_operator": "<",
+          "guaranteed_loss_interval": [
+            "16901/13000000",
+            "19449/13000000"
+          ]
+        },
+        {
+          "k": 3,
+          "checked": 165,
+          "optimum_count": 1,
+          "menu": [
+            "cellmapper_scvi|cellmapper_gauss_all_genes",
+            "novel",
+            "ss_opm"
+          ],
+          "worst_retention_loss": "1592103/13778770000",
+          "precision": "certified_pass",
+          "qualifying": 2,
+          "stored_pass": true,
+          "sufficient_radius": "12186667/27557540000",
+          "radius_operator": "<=",
+          "guaranteed_loss_interval": [
+            "12089177/688938500000",
+            "147121123/688938500000"
+          ]
+        }
+      ],
+      "minimum_within_budget": 3,
+      "retention_state": "stored_threshold_met",
+      "minimum_precision": "certified"
+    }
+  ]
+}

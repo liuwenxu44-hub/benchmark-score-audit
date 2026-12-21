@@ -1,0 +1,21 @@
+{
+  "official_views": 5,
+  "archived_display_rows": 114,
+  "unequal_pairs": 165,
+  "raw_Pearson_reversals_and_n": [
+    44,
+    156
+  ],
+  "across_names": [
+    37,
+    142
+  ],
+  "decisions": 28,
+  "use_checks": 210,
+  "same_lists_of_eight": 8,
+  "point_score_bounds": 51,
+  "near_bounds": 33,
+  "size_bounds": 7,
+  "fixed_menu_switches": 5,
+  "post_review": true
+}

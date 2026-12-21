@@ -1,0 +1,12 @@
+{
+ "files_matched": 7,
+ "score_fields": 250,
+ "menus": 720,
+ "decisions": 28,
+ "comparisons": 2300,
+ "max_abs_error": 8.881784197001252e-16,
+ "lp": 6331,
+ "scipy": "1.18.1",
+ "source_only_replay": 210,
+ "main_pairs": 4
+}

@@ -1,0 +1,8 @@
+filename,url,bytes,sha256
+op_results.json,https://raw.githubusercontent.com/openproblems-bio/results/dbf9aaf75cd4beb26f14f273c9e83056c7b3dce5/predict_modality/v0.2.0/results.json,284087,90f94044858bb33c18ebf9003e682c4d770490cdfa3eceacead595cb86e2d9d3
+op_config.json,https://raw.githubusercontent.com/openproblems-bio/results/dbf9aaf75cd4beb26f14f273c9e83056c7b3dce5/predict_modality/v0.2.0/config.json,1613,fca6a5e63f07e819dea1eca066264e78153c0256d50b03c471fcd2e317f7f30f
+method_info.json,https://raw.githubusercontent.com/openproblems-bio/results/dbf9aaf75cd4beb26f14f273c9e83056c7b3dce5/predict_modality/v0.2.0/method_info.json,24004,e95e0c30a7547394f500a3e074f7935259c8789d96d61877dace886bbb6fe69b
+metric_info.json,https://raw.githubusercontent.com/openproblems-bio/results/dbf9aaf75cd4beb26f14f273c9e83056c7b3dce5/predict_modality/v0.2.0/metric_info.json,6768,3854fb78fc0bc9a5cd09ac6e719d3e4ab83b4c8fe31e40d83db937f6a3ffbfc6
+dataset_info.json,https://raw.githubusercontent.com/openproblems-bio/results/dbf9aaf75cd4beb26f14f273c9e83056c7b3dce5/predict_modality/v0.2.0/dataset_info.json,15967,eeceb09ac0217ecb7d3345d534978f1b5ae2c03ffc8c64c8f298cb4522b974b3
+panda_aggregate.xlsx,https://pmc-oa-opendata.s3.amazonaws.com/PMC8799467.1/41591_2021_1620_MOESM4_ESM.xlsx,6212,65a4a245090ba6be818fca176319ebc2a5c92fe72c6aaa96989c776f46c35031
+supplementary_material_bbag667.zip,https://pmc-oa-opendata.s3.amazonaws.com/PMC13840179.1/supplementary_material_bbag667.zip,3046898,d7bd8bacb348eae301b2a5a67a884b4a44746e3153dd4ebfbebff8c6a8016596

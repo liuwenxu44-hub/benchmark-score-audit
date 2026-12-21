@@ -1,0 +1,16 @@
+test_equal_suprema_different_faces (__main__.Face.test_equal_suprema_different_faces) ... ok
+test_exhaustive_two_by_two_binary (__main__.Face.test_exhaustive_two_by_two_binary) ... ok
+test_lexical_priority_and_mean_priority (__main__.Face.test_lexical_priority_and_mean_priority) ... ok
+test_nonunique_face (__main__.Face.test_nonunique_face) ... ok
+test_unattained (__main__.Face.test_unattained) ... ok
+test_zero_and_identical_rows (__main__.Face.test_zero_and_identical_rows) ... ok
+test_boundaries (__main__.Protocol.test_boundaries) ... ok
+test_missing_and_separate (__main__.Protocol.test_missing_and_separate) ... ok
+test_reject (__main__.Protocol.test_reject) ... ok
+test_scale_min_zero_and_negative (__main__.Protocol.test_scale_min_zero_and_negative) ... ok
+test_target_is_evaluation_only (__main__.Protocol.test_target_is_evaluation_only) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.108s
+
+OK

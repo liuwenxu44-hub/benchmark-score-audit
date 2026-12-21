@@ -1,0 +1,98 @@
+{
+  "protocol": {
+    "filename": "protocol.json",
+    "url": null,
+    "bytes": 4146,
+    "sha256": "8462a73a6744f90fb9e5ac100b59058cf4dd3803b779e6a13a8703dfaec1368e"
+  },
+  "numeric_inputs": [
+    {
+      "filename": "op_results.json",
+      "url": "https://raw.githubusercontent.com/openproblems-bio/results/dbf9aaf75cd4beb26f14f273c9e83056c7b3dce5/predict_modality/v0.2.0/results.json",
+      "bytes": 284087,
+      "sha256": "90f94044858bb33c18ebf9003e682c4d770490cdfa3eceacead595cb86e2d9d3"
+    },
+    {
+      "filename": "op_config.json",
+      "url": "https://raw.githubusercontent.com/openproblems-bio/results/dbf9aaf75cd4beb26f14f273c9e83056c7b3dce5/predict_modality/v0.2.0/config.json",
+      "bytes": 1613,
+      "sha256": "fca6a5e63f07e819dea1eca066264e78153c0256d50b03c471fcd2e317f7f30f"
+    },
+    {
+      "filename": "method_info.json",
+      "url": "https://raw.githubusercontent.com/openproblems-bio/results/dbf9aaf75cd4beb26f14f273c9e83056c7b3dce5/predict_modality/v0.2.0/method_info.json",
+      "bytes": 24004,
+      "sha256": "e95e0c30a7547394f500a3e074f7935259c8789d96d61877dace886bbb6fe69b"
+    },
+    {
+      "filename": "metric_info.json",
+      "url": "https://raw.githubusercontent.com/openproblems-bio/results/dbf9aaf75cd4beb26f14f273c9e83056c7b3dce5/predict_modality/v0.2.0/metric_info.json",
+      "bytes": 6768,
+      "sha256": "3854fb78fc0bc9a5cd09ac6e719d3e4ab83b4c8fe31e40d83db937f6a3ffbfc6"
+    },
+    {
+      "filename": "dataset_info.json",
+      "url": "https://raw.githubusercontent.com/openproblems-bio/results/dbf9aaf75cd4beb26f14f273c9e83056c7b3dce5/predict_modality/v0.2.0/dataset_info.json",
+      "bytes": 15967,
+      "sha256": "eeceb09ac0217ecb7d3345d534978f1b5ae2c03ffc8c64c8f298cb4522b974b3"
+    },
+    {
+      "filename": "panda_aggregate.xlsx",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8799467.1/41591_2021_1620_MOESM4_ESM.xlsx",
+      "bytes": 6212,
+      "sha256": "65a4a245090ba6be818fca176319ebc2a5c92fe72c6aaa96989c776f46c35031"
+    }
+  ],
+  "comparison_evidence": [
+    {
+      "filename": "panda_original_ranks.html",
+      "url": "https://www.wouterbulten.nl/thesis/panda-challenge/#methods-to-select-the-15-teams-for-external-validation",
+      "bytes": 255603,
+      "sha256": "e0a8feb80a7f5fb2b358140589547ec3fef748e19ed6d06e0838352bd73bf321"
+    },
+    {
+      "filename": "openproblems_portal.html",
+      "url": "https://openproblems.bio/benchmarks/predict_modality/v0.2.0/",
+      "bytes": 1413917,
+      "sha256": "2bfa9ba7c746d47c7d06867e1492922ae6b032c44e591aa61d5ef912da897f44"
+    },
+    {
+      "filename": "leaderboard.js",
+      "url": "https://openproblems.bio/_astro/Leaderboard.CsMi3AbK.js",
+      "bytes": 60674,
+      "sha256": "5109b408ae3c4f1c41cfe528eb488858a834b7d95c6248223c947a100075659f"
+    },
+    {
+      "filename": "portal_results.js",
+      "url": "https://openproblems.bio/_astro/BenchmarkResults.B-A3RuXF.js",
+      "bytes": 5018,
+      "sha256": "64d29af168a3270f4c872c720cc9f32b27095a85debd9b2083a01641dd59d62c"
+    },
+    {
+      "filename": "op_results_repo_meta.json",
+      "url": "https://api.github.com/repos/openproblems-bio/results",
+      "bytes": 7099,
+      "sha256": "0d64dca8e59c74048b72251122e8799603ce6983da180e1dd2c2f7a2c8c66da3"
+    },
+    {
+      "filename": "panda_pre_registration.json",
+      "url": "https://zenodo.org/api/records/3715938",
+      "bytes": 7238,
+      "sha256": "95d9af5c4e087b9d1d07da6bef7af2b89348fbec392212cf1fc507872157959c"
+    }
+  ],
+  "local_transcriptions": [
+    {
+      "filename": "official_ui_reference.json",
+      "url": null,
+      "bytes": 26369,
+      "sha256": "e87e31448367d8027190875ed041d045ceb1b8287224a8ca16c7f7b702fcc492"
+    },
+    {
+      "filename": "panda_rank_crosswalk.csv",
+      "url": "https://www.wouterbulten.nl/thesis/panda-challenge/#methods-to-select-the-15-teams-for-external-validation",
+      "bytes": 440,
+      "sha256": "ed3e7101a46bffc5a6b7d8ccb53210577d7650b21a9f2f4543713c8f5e6760e9"
+    }
+  ]
+}

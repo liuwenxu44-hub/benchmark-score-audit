@@ -1,0 +1,30 @@
+{
+  "GEX_to_ADT": {
+    "eligible": 20,
+    "contrast": [
+      "ss_opm",
+      "senkin_tmp"
+    ],
+    "intercept": "73/10000",
+    "slope": "-1/125",
+    "tie": "73/80",
+    "weight_2021": "1/2",
+    "leaders": [
+      "ss_opm"
+    ],
+    "gap": "33/10000"
+  },
+  "complete_menu": {
+    "eligible": 11,
+    "tolerance": "1/1000",
+    "min_size_covering_one": 3,
+    "all_possible_near_leaders": [
+      "cellmapper_scvi|cellmapper_gauss_all_genes",
+      "cellmapper_scvi|cellmapper_hnoca_all_genes",
+      "knnr_py",
+      "novel",
+      "ss_opm"
+    ]
+  }
+}
+PASS: 9 derived files reproduced byte for byte.

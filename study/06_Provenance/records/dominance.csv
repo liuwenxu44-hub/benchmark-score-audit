@@ -1,0 +1,30 @@
+panel,candidate,one_rival_strict_excludes,conventional_Pareto_excludes,strict_rivals,Pareto_rivals
+Open Problems pooled,cellmapper_linear|cellmapper-cca,True,True,cellmapper_scvi|cellmapper_hnoca_all_genes / ss_opm,cellmapper_scvi|cellmapper_hnoca_all_genes / ss_opm
+Open Problems pooled,cellmapper_linear|cellmapper-pca,True,True,ss_opm,ss_opm
+Open Problems pooled,cellmapper_linear|cellmapper-pca-hvg,True,True,ss_opm,ss_opm
+Open Problems pooled,cellmapper_linear|cellmapper-pca-hvg-gauss,True,True,knnr_py / novel,knnr_py / novel
+Open Problems pooled,cellmapper_scvi|cellmapper_gauss_all_genes,False,False,,
+Open Problems pooled,cellmapper_scvi|cellmapper_hnoca_all_genes,False,False,,
+Open Problems pooled,knnr_py,False,False,,
+Open Problems pooled,knnr_r,True,True,cellmapper_linear|cellmapper-pca-hvg-gauss / cellmapper_scvi|cellmapper_gauss_all_genes / knnr_py / novel / ss_opm,cellmapper_linear|cellmapper-pca-hvg-gauss / cellmapper_scvi|cellmapper_gauss_all_genes / knnr_py / novel / ss_opm
+Open Problems pooled,lm,True,True,cellmapper_linear|cellmapper-pca / cellmapper_scvi|cellmapper_hnoca_all_genes / ss_opm,cellmapper_linear|cellmapper-pca / cellmapper_scvi|cellmapper_hnoca_all_genes / ss_opm
+Open Problems pooled,novel,False,False,,
+Open Problems pooled,ss_opm,False,False,,
+K562,Baseline,False,False,,
+K562,DFHiC,False,False,,
+K562,DeepHiC,True,True,DFHiC,DFHiC
+K562,HiCARN1,True,True,DFHiC / DeepHiC / iEnhance,DFHiC / DeepHiC / iEnhance
+K562,HiCARN2,True,True,DFHiC / iEnhance,DFHiC / iEnhance
+K562,HiCNN2,True,True,DFHiC / DeepHiC / HiCARN1 / HiCARN2 / iEnhance,DFHiC / DeepHiC / HiCARN1 / HiCARN2 / iEnhance
+K562,HiCPlus,True,True,DFHiC / DeepHiC / HiCARN1 / HiCARN2 / HiCNN2 / iEnhance,DFHiC / DeepHiC / HiCARN1 / HiCARN2 / HiCNN2 / iEnhance
+K562,iEnhance,False,False,,
+K562,SRHiC,True,True,Baseline / DFHiC / DeepHiC / HiCARN1 / HiCARN2 / HiCNN2 / HiCPlus / iEnhance,Baseline / DFHiC / DeepHiC / HiCARN1 / HiCARN2 / HiCNN2 / HiCPlus / iEnhance
+CH12-LX,Baseline,False,False,,
+CH12-LX,DFHiC,False,False,,
+CH12-LX,DeepHiC,True,True,DFHiC,DFHiC
+CH12-LX,HiCARN1,True,True,DFHiC,DFHiC
+CH12-LX,HiCARN2,True,True,DFHiC / DeepHiC / iEnhance,DFHiC / DeepHiC / iEnhance
+CH12-LX,HiCNN2,True,True,DFHiC / DeepHiC,DFHiC / DeepHiC
+CH12-LX,HiCPlus,True,True,DFHiC / DeepHiC / HiCARN1 / HiCARN2 / HiCNN2 / iEnhance,DFHiC / DeepHiC / HiCARN1 / HiCARN2 / HiCNN2 / iEnhance
+CH12-LX,iEnhance,False,False,,
+CH12-LX,SRHiC,True,True,Baseline / DFHiC / DeepHiC / HiCARN1 / HiCARN2 / HiCNN2 / HiCPlus / iEnhance,Baseline / DFHiC / DeepHiC / HiCARN1 / HiCARN2 / HiCNN2 / HiCPlus / iEnhance

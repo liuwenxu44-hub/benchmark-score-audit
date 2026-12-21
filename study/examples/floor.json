@@ -1,0 +1,15 @@
+{
+  "tasks": [
+    "gex2adt",
+    "adt2gex",
+    "gex2atac",
+    "atac2gex"
+  ],
+  "mode": "joint",
+  "metric": "mean_pearson_per_cell",
+  "direction": "max",
+  "budget": 2,
+  "floor": "1/200",
+  "tolerance": "0.001",
+  "delta": "0.000049"
+}

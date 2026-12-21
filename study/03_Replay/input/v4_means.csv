@@ -1,0 +1,12 @@
+configuration,gex2adt,adt2gex,gex2atac,atac2gex
+cellmapper_linear|cellmapper-cca,0.62465,0.79925,0.1282,0.5066
+cellmapper_linear|cellmapper-pca,0.6469,0.8007,0.12805,0.5146
+cellmapper_linear|cellmapper-pca-hvg,0.65445,0.8007,0.13615,0.4763
+cellmapper_linear|cellmapper-pca-hvg-gauss,0.6766,0.80555,0.09845,0.4661
+cellmapper_scvi|cellmapper_gauss_all_genes,0.6697,0.808,0.09365,0.5252
+cellmapper_scvi|cellmapper_hnoca_all_genes,0.64405,0.8074,0.13075,0.5135
+knnr_py,0.68005,0.8069,0.10665,0.5302
+knnr_r,0.6637,0.8009,0.06855,0.44445
+lm,0.6133,0.80025,0.1219,0.50315
+novel,0.68065,0.8134,0.13575,0.47985
+ss_opm,0.7132,0.8033,0.139,0.54515

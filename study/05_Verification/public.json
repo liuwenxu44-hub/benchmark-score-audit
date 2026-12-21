@@ -1,0 +1,48 @@
+{
+  "abstract_counts": {
+    "calculated_AP": "11/30",
+    "list_length": 5,
+    "positive_placements_checked": 10
+  },
+  "hic_exact": {
+    "checks": {
+      "condition_champion_rows": 18,
+      "dual_inequalities": 162,
+      "increment_comparisons": 18,
+      "method_certificates": 18,
+      "primal_inequalities": 144
+    },
+    "increment": [
+      [
+        "CH12-LX",
+        "iEnhance",
+        "exclude"
+      ]
+    ],
+    "status": "PASS"
+  },
+  "open_problems_exact": {
+    "configurations": 11,
+    "never_first": 7,
+    "tie_only": [],
+    "unique_first": [
+      "cellmapper_scvi|cellmapper_gauss_all_genes",
+      "knnr_py",
+      "novel",
+      "ss_opm"
+    ]
+  },
+  "panda": {
+    "all_15_change_Europe_weight": "11/29",
+    "original_1_vs_5_tie_Europe_weight": "7/10",
+    "retained_of_14_US_Europe": [
+      11,
+      11
+    ],
+    "reversed_beyond_0.010_US_Europe": [
+      1,
+      0
+    ],
+    "teams": 15
+  }
+}

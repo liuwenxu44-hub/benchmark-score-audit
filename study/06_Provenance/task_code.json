@@ -1,0 +1,27 @@
+[
+  {
+    "url": "https://raw.githubusercontent.com/openproblems-bio/task_predict_modality/a065cbb1e7a2ebfd1d0cefe2426f1c67977d347d/src/data_processors/process_dataset/script.R",
+    "name": "process.R",
+    "sha256": "b110951269afcaf24762cfc4d61876fff4f067e40f8382d8a808f5c7fd97c016"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/openproblems-bio/task_predict_modality/a065cbb1e7a2ebfd1d0cefe2426f1c67977d347d/src/data_processors/process_dataset/config.vsh.yaml",
+    "name": "process.yaml",
+    "sha256": "45b6f13fb6bda25987db2e054b92597613cc89f1571e83bfbf0d7253f2c14d8b"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/openproblems-bio/task_predict_modality/a065cbb1e7a2ebfd1d0cefe2426f1c67977d347d/scripts/create_datasets/resources.sh",
+    "name": "datasets.sh",
+    "sha256": "3a8b9b4184ad039960fbe9026d4318de55779a07e2ec1d4f4d7ae9e2fd5e7235"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/openproblems-bio/task_predict_modality/a065cbb1e7a2ebfd1d0cefe2426f1c67977d347d/src/workflows/process_datasets/main.nf",
+    "name": "process.nf",
+    "sha256": "c5aafdc48f08ad404e0360cae45467343ada7114da07fa3a2ad23aa6ae056ed4"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/openproblems-bio/task_predict_modality/a065cbb1e7a2ebfd1d0cefe2426f1c67977d347d/src/metrics/correlation/script.R",
+    "name": "metric.R",
+    "sha256": "60021efe7fbd1a98d5015db24f1e6b229f5a82ebf90932b91b34b87bbf83a29b"
+  }
+]

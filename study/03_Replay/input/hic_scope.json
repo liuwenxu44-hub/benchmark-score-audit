@@ -1,0 +1,89 @@
+{
+  "analysis_id": "bbag667-loop-f1-simplex-v1",
+  "registered_at_utc": "2026-12-09T22:43:31+00:00",
+  "registered_before": "Any numerical rankings, Pareto comparison, weight optimization or candidate classification from the S5 worksheet in this audit. Schema, number formats, and the published article recommendations were inspected.",
+  "reference_article": {
+    "doi": "10.1093/bib/bbag667",
+    "pmcid_version": "PMC13840179.1",
+    "url": "https://academic.oup.com/bib/article/27/6/bbag667/9191239"
+  },
+  "panels": {
+    "K562": "primary external cell line",
+    "CH12-LX": "secondary external species"
+  },
+  "structure_validation_only_panel": "GM12878",
+  "depths_m_reads": [
+    30,
+    60,
+    90,
+    120,
+    150,
+    180,
+    300,
+    420,
+    540
+  ],
+  "methods": [
+    "Baseline",
+    "DFHiC",
+    "DeepHiC",
+    "HiCARN1",
+    "HiCARN2",
+    "HiCNN2",
+    "HiCPlus",
+    "iEnhance",
+    "SRHiC"
+  ],
+  "endpoint": "Published S5 reference loop F1, a mean of original per-replicate genome-wide F1 values. Use the stored scores as points. F1 is scored from 0 to 1, higher is better.",
+  "problem": "Choose one fixed configuration per cell-line panel for all depths. A nonnegative depth weight vector sums to 1 and can contain zero entries.",
+  "comparators": [
+    "Original Table 3 and relevant Results and Discussion",
+    "Union of all maximum-score methods at each depth, including ties",
+    "One-competitor weak and all-coordinate strict Pareto dominance",
+    "Entire closed weight simplex"
+  ],
+  "all_weight_objective": "For each configuration maximize its minimum weighted F1 gap over every other eligible configuration. Exact stored-decimal Fraction signs classify can_be_unique_first, tie_only or never_first. A feasible weighting and feasible convex competitor mixture supply matching rational bounds.",
+  "envelope_rule": "If score profiles are identical, treat them as one profile for the smallest exact-score envelope. Keep one representative for each distinct uniquely optimal profile. Co-leader classification still refers to the entire eligible menu.",
+  "precision": {
+    "reported_f1_decimal_places": 3,
+    "decimal_source": "Original Loop Results reports F1 to three decimals, including the training-matched and high-depth comparisons. S5 uses General format and has finer stored decimal text.",
+    "pairwise_gap_guard": "0.001",
+    "interpretation": "Perturbing each F1 independently by up to 0.0005 moves every weighted pair gap and maximized gap by at most 0.001. This is a display-resolution check and supplies no sampling uncertainty.",
+    "rounding_check": "Also report endpoint and single-rival dominance relations after rounding every S5 score to three decimal places, using round-half-even at exact decimal ties."
+  },
+  "report_baseline": {
+    "K562": {
+      "already_highlighted": [
+        "Baseline",
+        "DFHiC",
+        "iEnhance"
+      ],
+      "already_flagged_whole_panel_loop_f1": [
+        "HiCPlus"
+      ]
+    },
+    "CH12-LX": {
+      "already_highlighted": [
+        "Baseline",
+        "DFHiC",
+        "iEnhance"
+      ],
+      "already_flagged_whole_panel_loop_f1": [
+        "HiCPlus"
+      ]
+    },
+    "detailed_mapping": "freeze/original_report_baseline.csv"
+  },
+  "increment_rule": {
+    "retention": "Exact maximin gap strictly greater than 0.001. Method is absent from the published positive shortlist and from the endpoint-champion unions at stored and display precision. The endpoint miss must persist when one pair gap can move by 0.001.",
+    "exclusion": "Exact maximin gap strictly less than -0.001. Method has no single weak dominator at stored or display precision. Against every rival, at least one depth favors the focal method by more than 0.001. The article did not already flag this method as poor across the focal loop-F1 panel.",
+    "gate": "Report each panel separately, including negative findings. At least one finding meeting the retention or exclusion rule counts as an increment. Stop if neither panel qualifies. No inference about deployment or decision accuracy."
+  },
+  "backup": "Only a fallback if the main source cannot support the specified audit before results. A completed primary audit, including a negative audit, does not trigger a search for an alternative favorable case.",
+  "use_scope": "Analysis of published method-by-condition summaries for noncommercial scholarly review. This description grants no additional rights.",
+  "record_history": {
+    "description": "Reader-facing description derived from the archived analysis record. The date in that record refers to the retrospective audit.",
+    "archived_sha256": "457afb201bc69dffaa97930d6b3a084ca504c666d78a913a65eab243c409afa1",
+    "documentation_date": "2026-12-14"
+  }
+}

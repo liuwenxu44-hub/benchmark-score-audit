@@ -1,0 +1,14 @@
+{
+  "tasks": [
+    "GEX_ADT_2021",
+    "GEX_ADT_2022"
+  ],
+  "mode": "joint",
+  "metric": "mean_pearson_per_cell",
+  "direction": "max",
+  "budget": 1,
+  "weights": {
+    "GEX_ADT_2021": "1/2",
+    "GEX_ADT_2022": "1/2"
+  }
+}

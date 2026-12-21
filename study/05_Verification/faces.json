@@ -1,0 +1,388 @@
+{
+  "scipy": "1.18.1",
+  "LPs": 640,
+  "matched": 28,
+  "unattained": 8,
+  "rows": [
+    {
+      "source": "2021",
+      "target": "2022",
+      "k": 1,
+      "rule": "average",
+      "recorded": true,
+      "independent": true,
+      "max_slack": 1.0,
+      "witness_pairs": [
+        [
+          "ss_opm",
+          "novel"
+        ]
+      ]
+    },
+    {
+      "source": "2021",
+      "target": "2022",
+      "k": 2,
+      "rule": "robust",
+      "recorded": true,
+      "independent": true,
+      "max_slack": 1.0,
+      "witness_pairs": [
+        [
+          "ss_opm",
+          "novel"
+        ]
+      ]
+    },
+    {
+      "source": "2021",
+      "target": "2022",
+      "k": 2,
+      "rule": "endpoint",
+      "recorded": true,
+      "independent": true,
+      "max_slack": 1.0,
+      "witness_pairs": [
+        [
+          "ss_opm",
+          "novel"
+        ]
+      ]
+    },
+    {
+      "source": "2021",
+      "target": "2022",
+      "k": 2,
+      "rule": "average",
+      "recorded": false,
+      "independent": false,
+      "max_slack": -0.0,
+      "witness_pairs": []
+    },
+    {
+      "source": "2021",
+      "target": "2022",
+      "k": 3,
+      "rule": "robust",
+      "recorded": true,
+      "independent": true,
+      "max_slack": 0.0038,
+      "witness_pairs": [
+        [
+          "cellmapper_scvi|cellmapper_hnoca_all_genes",
+          "ss_opm"
+        ]
+      ]
+    },
+    {
+      "source": "2021",
+      "target": "2022",
+      "k": 3,
+      "rule": "endpoint",
+      "recorded": true,
+      "independent": true,
+      "max_slack": 0.0038,
+      "witness_pairs": [
+        [
+          "cellmapper_scvi|cellmapper_hnoca_all_genes",
+          "ss_opm"
+        ]
+      ]
+    },
+    {
+      "source": "2021",
+      "target": "2022",
+      "k": 3,
+      "rule": "average",
+      "recorded": false,
+      "independent": false,
+      "max_slack": -0.0,
+      "witness_pairs": []
+    },
+    {
+      "source": "2022",
+      "target": "2021",
+      "k": 1,
+      "rule": "average",
+      "recorded": true,
+      "independent": true,
+      "max_slack": 1.0,
+      "witness_pairs": [
+        [
+          "ss_opm",
+          "novel"
+        ]
+      ]
+    },
+    {
+      "source": "2022",
+      "target": "2021",
+      "k": 2,
+      "rule": "robust",
+      "recorded": false,
+      "independent": false,
+      "max_slack": -0.0,
+      "witness_pairs": []
+    },
+    {
+      "source": "2022",
+      "target": "2021",
+      "k": 2,
+      "rule": "endpoint",
+      "recorded": false,
+      "independent": false,
+      "max_slack": -0.0,
+      "witness_pairs": []
+    },
+    {
+      "source": "2022",
+      "target": "2021",
+      "k": 2,
+      "rule": "average",
+      "recorded": false,
+      "independent": false,
+      "max_slack": -0.0,
+      "witness_pairs": []
+    },
+    {
+      "source": "2022",
+      "target": "2021",
+      "k": 3,
+      "rule": "robust",
+      "recorded": false,
+      "independent": false,
+      "max_slack": -0.0,
+      "witness_pairs": []
+    },
+    {
+      "source": "2022",
+      "target": "2021",
+      "k": 3,
+      "rule": "endpoint",
+      "recorded": false,
+      "independent": false,
+      "max_slack": -0.0,
+      "witness_pairs": []
+    },
+    {
+      "source": "2022",
+      "target": "2021",
+      "k": 3,
+      "rule": "average",
+      "recorded": false,
+      "independent": false,
+      "max_slack": -0.0,
+      "witness_pairs": []
+    },
+    {
+      "source": "K562",
+      "target": "CH12-LX",
+      "k": 1,
+      "rule": "average",
+      "recorded": true,
+      "independent": true,
+      "max_slack": 1.0,
+      "witness_pairs": [
+        [
+          "Baseline",
+          "DFHiC"
+        ]
+      ]
+    },
+    {
+      "source": "K562",
+      "target": "CH12-LX",
+      "k": 2,
+      "rule": "robust",
+      "recorded": true,
+      "independent": true,
+      "max_slack": 1.0,
+      "witness_pairs": [
+        [
+          "Baseline",
+          "DFHiC"
+        ]
+      ]
+    },
+    {
+      "source": "K562",
+      "target": "CH12-LX",
+      "k": 2,
+      "rule": "endpoint",
+      "recorded": true,
+      "independent": true,
+      "max_slack": 1.0,
+      "witness_pairs": [
+        [
+          "Baseline",
+          "DFHiC"
+        ]
+      ]
+    },
+    {
+      "source": "K562",
+      "target": "CH12-LX",
+      "k": 2,
+      "rule": "average",
+      "recorded": true,
+      "independent": true,
+      "max_slack": 1.0,
+      "witness_pairs": [
+        [
+          "Baseline",
+          "DFHiC"
+        ]
+      ]
+    },
+    {
+      "source": "K562",
+      "target": "CH12-LX",
+      "k": 3,
+      "rule": "robust",
+      "recorded": true,
+      "independent": true,
+      "max_slack": 1.0,
+      "witness_pairs": [
+        [
+          "Baseline",
+          "DFHiC"
+        ]
+      ]
+    },
+    {
+      "source": "K562",
+      "target": "CH12-LX",
+      "k": 3,
+      "rule": "endpoint",
+      "recorded": true,
+      "independent": true,
+      "max_slack": 1.0,
+      "witness_pairs": [
+        [
+          "Baseline",
+          "DFHiC"
+        ]
+      ]
+    },
+    {
+      "source": "K562",
+      "target": "CH12-LX",
+      "k": 3,
+      "rule": "average",
+      "recorded": true,
+      "independent": true,
+      "max_slack": 1.0,
+      "witness_pairs": [
+        [
+          "Baseline",
+          "DFHiC"
+        ]
+      ]
+    },
+    {
+      "source": "CH12-LX",
+      "target": "K562",
+      "k": 1,
+      "rule": "average",
+      "recorded": true,
+      "independent": true,
+      "max_slack": 1.0,
+      "witness_pairs": [
+        [
+          "DFHiC",
+          "Baseline"
+        ]
+      ]
+    },
+    {
+      "source": "CH12-LX",
+      "target": "K562",
+      "k": 2,
+      "rule": "robust",
+      "recorded": true,
+      "independent": true,
+      "max_slack": 1.0,
+      "witness_pairs": [
+        [
+          "DFHiC",
+          "Baseline"
+        ]
+      ]
+    },
+    {
+      "source": "CH12-LX",
+      "target": "K562",
+      "k": 2,
+      "rule": "endpoint",
+      "recorded": true,
+      "independent": true,
+      "max_slack": 1.0,
+      "witness_pairs": [
+        [
+          "DFHiC",
+          "Baseline"
+        ]
+      ]
+    },
+    {
+      "source": "CH12-LX",
+      "target": "K562",
+      "k": 2,
+      "rule": "average",
+      "recorded": true,
+      "independent": true,
+      "max_slack": 1.0,
+      "witness_pairs": [
+        [
+          "DFHiC",
+          "Baseline"
+        ]
+      ]
+    },
+    {
+      "source": "CH12-LX",
+      "target": "K562",
+      "k": 3,
+      "rule": "robust",
+      "recorded": true,
+      "independent": true,
+      "max_slack": 1.0,
+      "witness_pairs": [
+        [
+          "DFHiC",
+          "Baseline"
+        ]
+      ]
+    },
+    {
+      "source": "CH12-LX",
+      "target": "K562",
+      "k": 3,
+      "rule": "endpoint",
+      "recorded": true,
+      "independent": true,
+      "max_slack": 1.0,
+      "witness_pairs": [
+        [
+          "DFHiC",
+          "Baseline"
+        ]
+      ]
+    },
+    {
+      "source": "CH12-LX",
+      "target": "K562",
+      "k": 3,
+      "rule": "average",
+      "recorded": true,
+      "independent": true,
+      "max_slack": 1.0,
+      "witness_pairs": [
+        [
+          "DFHiC",
+          "Baseline"
+        ]
+      ]
+    }
+  ]
+}

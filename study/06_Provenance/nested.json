@@ -1,0 +1,9 @@
+{
+  "changed": [
+    "README.md",
+    "SHA256SUMS.txt",
+    "SOURCES.md"
+  ],
+  "unchanged": 66,
+  "sha256": "6dfcd0c7efc972668226e56cec1736237fd19e02a61837c5b0228afe6ccac77c"
+}

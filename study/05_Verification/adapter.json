@@ -1,0 +1,286 @@
+[
+  {
+    "source": "2021",
+    "target": "2022",
+    "k": 2,
+    "source_menu": [
+      "novel",
+      "ss_opm"
+    ],
+    "choice_or_limit": "ss_opm",
+    "target_best": "novel",
+    "total_supremum": "9381/760000",
+    "weights_or_limit": [
+      "7/76",
+      "69/76",
+      "0",
+      "0"
+    ],
+    "attained": true,
+    "actual_choice_at_boundary": "ss_opm",
+    "omission": "0",
+    "selection": "9381/760000",
+    "checkable_weights": [
+      "7/76",
+      "69/76",
+      "0",
+      "0"
+    ],
+    "loss_at_checkable_weights": "9381/760000",
+    "perturbation_certificate": "none_for_reselection"
+  },
+  {
+    "source": "2021",
+    "target": "2022",
+    "k": 3,
+    "source_menu": [
+      "cellmapper_scvi|cellmapper_hnoca_all_genes",
+      "novel",
+      "ss_opm"
+    ],
+    "choice_or_limit": "cellmapper_scvi|cellmapper_hnoca_all_genes",
+    "target_best": "ss_opm",
+    "total_supremum": "671/10000",
+    "weights_or_limit": [
+      "0",
+      "0",
+      "0",
+      "1"
+    ],
+    "attained": true,
+    "actual_choice_at_boundary": "cellmapper_scvi|cellmapper_hnoca_all_genes",
+    "omission": "0",
+    "selection": "671/10000",
+    "checkable_weights": [
+      "0",
+      "0",
+      "0",
+      "1"
+    ],
+    "loss_at_checkable_weights": "671/10000",
+    "perturbation_certificate": "none_for_reselection"
+  },
+  {
+    "source": "2022",
+    "target": "2021",
+    "k": 2,
+    "source_menu": [
+      "novel",
+      "ss_opm"
+    ],
+    "choice_or_limit": "novel",
+    "target_best": "ss_opm",
+    "total_supremum": "28143/1985000",
+    "weights_or_limit": [
+      "160/397",
+      "237/397",
+      "0",
+      "0"
+    ],
+    "attained": false,
+    "actual_choice_at_boundary": "ss_opm",
+    "omission": "0",
+    "selection": "28143/1985000",
+    "checkable_weights": [
+      "9999999/24812500",
+      "14812501/24812500",
+      "0",
+      "0"
+    ],
+    "loss_at_checkable_weights": "219867159/15507812500",
+    "perturbation_certificate": "none_for_reselection"
+  },
+  {
+    "source": "2022",
+    "target": "2021",
+    "k": 3,
+    "source_menu": [
+      "knnr_py",
+      "novel",
+      "ss_opm"
+    ],
+    "choice_or_limit": "novel",
+    "target_best": "ss_opm",
+    "total_supremum": "28143/1985000",
+    "weights_or_limit": [
+      "160/397",
+      "237/397",
+      "0",
+      "0"
+    ],
+    "attained": false,
+    "actual_choice_at_boundary": "ss_opm",
+    "omission": "0",
+    "selection": "28143/1985000",
+    "checkable_weights": [
+      "9999999/24812500",
+      "1066500028727/1786500000000",
+      "109/4500000000",
+      "0"
+    ],
+    "loss_at_checkable_weights": "253286970586567/17865000000000000",
+    "perturbation_certificate": "none_for_reselection"
+  },
+  {
+    "source": "K562",
+    "target": "CH12-LX",
+    "k": 2,
+    "source_menu": [
+      "Baseline",
+      "DFHiC"
+    ],
+    "choice_or_limit": "Baseline",
+    "target_best": "DFHiC",
+    "total_supremum": "182603872899000037843629999999999/1491401000000000300000000000000000",
+    "weights_or_limit": [
+      "0",
+      "0",
+      "0",
+      "20968800000000005/29828020000000006",
+      "0",
+      "0",
+      "8859220000000001/29828020000000006",
+      "0",
+      "0"
+    ],
+    "attained": true,
+    "actual_choice_at_boundary": "Baseline",
+    "omission": "0",
+    "selection": "182603872899000037843629999999999/1491401000000000300000000000000000",
+    "checkable_weights": [
+      "0",
+      "0",
+      "0",
+      "20968800000000005/29828020000000006",
+      "0",
+      "0",
+      "8859220000000001/29828020000000006",
+      "0",
+      "0"
+    ],
+    "loss_at_checkable_weights": "182603872899000037843629999999999/1491401000000000300000000000000000",
+    "perturbation_certificate": "none_for_reselection"
+  },
+  {
+    "source": "K562",
+    "target": "CH12-LX",
+    "k": 3,
+    "source_menu": [
+      "Baseline",
+      "DFHiC",
+      "iEnhance"
+    ],
+    "choice_or_limit": "Baseline",
+    "target_best": "DFHiC",
+    "total_supremum": "273716023266026491203266701200546151889999999993/2244258509100010455615000000003500000000000000000",
+    "weights_or_limit": [
+      "0",
+      "0",
+      "2207475342999986050979999999999/22442585091000104556150000000035",
+      "25769294350000183824500000000063/44885170182000209112300000000070",
+      "0",
+      "0",
+      "14700925146000053185840000000009/44885170182000209112300000000070",
+      "0",
+      "0"
+    ],
+    "attained": true,
+    "actual_choice_at_boundary": "Baseline",
+    "omission": "0",
+    "selection": "273716023266026491203266701200546151889999999993/2244258509100010455615000000003500000000000000000",
+    "checkable_weights": [
+      "0",
+      "0",
+      "2207475342999986050979999999999/22442585091000104556150000000035",
+      "25769294350000183824500000000063/44885170182000209112300000000070",
+      "0",
+      "0",
+      "14700925146000053185840000000009/44885170182000209112300000000070",
+      "0",
+      "0"
+    ],
+    "loss_at_checkable_weights": "273716023266026491203266701200546151889999999993/2244258509100010455615000000003500000000000000000",
+    "perturbation_certificate": "none_for_reselection"
+  },
+  {
+    "source": "CH12-LX",
+    "target": "K562",
+    "k": 2,
+    "source_menu": [
+      "Baseline",
+      "DFHiC"
+    ],
+    "choice_or_limit": "DFHiC",
+    "target_best": "Baseline",
+    "total_supremum": "14046451761461541372586923076923/98079307692307700000000000000000",
+    "weights_or_limit": [
+      "0",
+      "0",
+      "0",
+      "218573076923077/980793076923077",
+      "0",
+      "0",
+      "762220000000000/980793076923077",
+      "0",
+      "0"
+    ],
+    "attained": true,
+    "actual_choice_at_boundary": "DFHiC",
+    "omission": "0",
+    "selection": "14046451761461541372586923076923/98079307692307700000000000000000",
+    "checkable_weights": [
+      "0",
+      "0",
+      "0",
+      "218573076923077/980793076923077",
+      "0",
+      "0",
+      "762220000000000/980793076923077",
+      "0",
+      "0"
+    ],
+    "loss_at_checkable_weights": "14046451761461541372586923076923/98079307692307700000000000000000",
+    "perturbation_certificate": "none_for_reselection"
+  },
+  {
+    "source": "CH12-LX",
+    "target": "K562",
+    "k": 3,
+    "source_menu": [
+      "Baseline",
+      "DFHiC",
+      "iEnhance"
+    ],
+    "choice_or_limit": "DFHiC",
+    "target_best": "Baseline",
+    "total_supremum": "14046451761461541372586923076923/98079307692307700000000000000000",
+    "weights_or_limit": [
+      "0",
+      "0",
+      "0",
+      "218573076923077/980793076923077",
+      "0",
+      "0",
+      "762220000000000/980793076923077",
+      "0",
+      "0"
+    ],
+    "attained": true,
+    "actual_choice_at_boundary": "DFHiC",
+    "omission": "0",
+    "selection": "14046451761461541372586923076923/98079307692307700000000000000000",
+    "checkable_weights": [
+      "0",
+      "0",
+      "0",
+      "218573076923077/980793076923077",
+      "0",
+      "0",
+      "762220000000000/980793076923077",
+      "0",
+      "0"
+    ],
+    "loss_at_checkable_weights": "14046451761461541372586923076923/98079307692307700000000000000000",
+    "perturbation_certificate": "none_for_reselection"
+  }
+]

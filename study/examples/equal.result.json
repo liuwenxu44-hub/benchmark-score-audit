@@ -1,0 +1,357 @@
+{
+  "specification": {
+    "tasks": [
+      "GEX_ADT_2021",
+      "GEX_ADT_2022"
+    ],
+    "mode": "joint",
+    "metric": "mean_pearson_per_cell",
+    "direction": "max",
+    "budget": 1,
+    "weights": {
+      "GEX_ADT_2021": "1/2",
+      "GEX_ADT_2022": "1/2"
+    }
+  },
+  "replay": false,
+  "results": [
+    {
+      "tasks": [
+        "GEX_ADT_2021",
+        "GEX_ADT_2022"
+      ],
+      "eligible": [
+        "cellmapper_linear|cellmapper-cca",
+        "cellmapper_linear|cellmapper-cca-hvg",
+        "cellmapper_linear|cellmapper-cca-hvg-gauss",
+        "cellmapper_linear|cellmapper-pca",
+        "cellmapper_linear|cellmapper-pca-hvg",
+        "cellmapper_linear|cellmapper-pca-hvg-gauss",
+        "cellmapper_scvi|cellmapper_gauss_all_genes",
+        "cellmapper_scvi|cellmapper_gauss_hvg",
+        "cellmapper_scvi|cellmapper_gauss_hvg_log_cp10k",
+        "cellmapper_scvi|cellmapper_hnoca_all_genes",
+        "cellmapper_scvi|cellmapper_hnoca_hvg",
+        "guanlab_dengkw_pm",
+        "knnr_py",
+        "knnr_r",
+        "lm",
+        "novel",
+        "scipenn",
+        "senkin_tmp",
+        "simple_mlp",
+        "ss_opm"
+      ],
+      "excluded_for_coverage": {
+        "babel": [
+          {
+            "panel": "source",
+            "task": "GEX_ADT_2021",
+            "status": "unscored"
+          },
+          {
+            "panel": "source",
+            "task": "GEX_ADT_2022",
+            "status": "unscored"
+          }
+        ],
+        "scbutterfly": [
+          {
+            "panel": "source",
+            "task": "GEX_ADT_2021",
+            "status": "unscored"
+          },
+          {
+            "panel": "source",
+            "task": "GEX_ADT_2022",
+            "status": "unscored"
+          }
+        ]
+      },
+      "sampling_stability": "unknown",
+      "deployment_recommendation": null,
+      "state": "conditional_audit_only",
+      "deployment_stop": "requires_target_evidence_and_practical_margin",
+      "score_precision": "stored_only",
+      "leaders": {
+        "cellmapper_linear|cellmapper-cca": {
+          "gap": "-1771/20000",
+          "classification": "excluded",
+          "precision": "stored_only",
+          "witness": [
+            "1/2",
+            "1/2"
+          ],
+          "rival_mixture": {
+            "ss_opm": "1"
+          }
+        },
+        "cellmapper_linear|cellmapper-cca-hvg": {
+          "gap": "-67/800",
+          "classification": "excluded",
+          "precision": "stored_only",
+          "witness": [
+            "1/2",
+            "1/2"
+          ],
+          "rival_mixture": {
+            "ss_opm": "1"
+          }
+        },
+        "cellmapper_linear|cellmapper-cca-hvg-gauss": {
+          "gap": "-1191/20000",
+          "classification": "excluded",
+          "precision": "stored_only",
+          "witness": [
+            "1/2",
+            "1/2"
+          ],
+          "rival_mixture": {
+            "ss_opm": "1"
+          }
+        },
+        "cellmapper_linear|cellmapper-pca": {
+          "gap": "-663/10000",
+          "classification": "excluded",
+          "precision": "stored_only",
+          "witness": [
+            "1/2",
+            "1/2"
+          ],
+          "rival_mixture": {
+            "ss_opm": "1"
+          }
+        },
+        "cellmapper_linear|cellmapper-pca-hvg": {
+          "gap": "-47/800",
+          "classification": "excluded",
+          "precision": "stored_only",
+          "witness": [
+            "1/2",
+            "1/2"
+          ],
+          "rival_mixture": {
+            "ss_opm": "1"
+          }
+        },
+        "cellmapper_linear|cellmapper-pca-hvg-gauss": {
+          "gap": "-183/5000",
+          "classification": "excluded",
+          "precision": "stored_only",
+          "witness": [
+            "1/2",
+            "1/2"
+          ],
+          "rival_mixture": {
+            "ss_opm": "1"
+          }
+        },
+        "cellmapper_scvi|cellmapper_gauss_all_genes": {
+          "gap": "-87/2000",
+          "classification": "excluded",
+          "precision": "stored_only",
+          "witness": [
+            "1/2",
+            "1/2"
+          ],
+          "rival_mixture": {
+            "ss_opm": "1"
+          }
+        },
+        "cellmapper_scvi|cellmapper_gauss_hvg": {
+          "gap": "-379/10000",
+          "classification": "excluded",
+          "precision": "stored_only",
+          "witness": [
+            "1/2",
+            "1/2"
+          ],
+          "rival_mixture": {
+            "ss_opm": "1"
+          }
+        },
+        "cellmapper_scvi|cellmapper_gauss_hvg_log_cp10k": {
+          "gap": "-37/1000",
+          "classification": "excluded",
+          "precision": "stored_only",
+          "witness": [
+            "1/2",
+            "1/2"
+          ],
+          "rival_mixture": {
+            "ss_opm": "1"
+          }
+        },
+        "cellmapper_scvi|cellmapper_hnoca_all_genes": {
+          "gap": "-1383/20000",
+          "classification": "excluded",
+          "precision": "stored_only",
+          "witness": [
+            "1/2",
+            "1/2"
+          ],
+          "rival_mixture": {
+            "ss_opm": "1"
+          }
+        },
+        "cellmapper_scvi|cellmapper_hnoca_hvg": {
+          "gap": "-1143/20000",
+          "classification": "excluded",
+          "precision": "stored_only",
+          "witness": [
+            "1/2",
+            "1/2"
+          ],
+          "rival_mixture": {
+            "ss_opm": "1"
+          }
+        },
+        "guanlab_dengkw_pm": {
+          "gap": "-217/10000",
+          "classification": "excluded",
+          "precision": "stored_only",
+          "witness": [
+            "1/2",
+            "1/2"
+          ],
+          "rival_mixture": {
+            "ss_opm": "1"
+          }
+        },
+        "knnr_py": {
+          "gap": "-663/20000",
+          "classification": "excluded",
+          "precision": "stored_only",
+          "witness": [
+            "1/2",
+            "1/2"
+          ],
+          "rival_mixture": {
+            "ss_opm": "1"
+          }
+        },
+        "knnr_r": {
+          "gap": "-99/2000",
+          "classification": "excluded",
+          "precision": "stored_only",
+          "witness": [
+            "1/2",
+            "1/2"
+          ],
+          "rival_mixture": {
+            "ss_opm": "1"
+          }
+        },
+        "lm": {
+          "gap": "-999/10000",
+          "classification": "excluded",
+          "precision": "stored_only",
+          "witness": [
+            "1/2",
+            "1/2"
+          ],
+          "rival_mixture": {
+            "ss_opm": "1"
+          }
+        },
+        "novel": {
+          "gap": "-651/20000",
+          "classification": "excluded",
+          "precision": "stored_only",
+          "witness": [
+            "1/2",
+            "1/2"
+          ],
+          "rival_mixture": {
+            "ss_opm": "1"
+          }
+        },
+        "scipenn": {
+          "gap": "-613/10000",
+          "classification": "excluded",
+          "precision": "stored_only",
+          "witness": [
+            "1/2",
+            "1/2"
+          ],
+          "rival_mixture": {
+            "ss_opm": "1"
+          }
+        },
+        "senkin_tmp": {
+          "gap": "-33/10000",
+          "classification": "excluded",
+          "precision": "stored_only",
+          "witness": [
+            "1/2",
+            "1/2"
+          ],
+          "rival_mixture": {
+            "ss_opm": "1"
+          }
+        },
+        "simple_mlp": {
+          "gap": "-457/10000",
+          "classification": "excluded",
+          "precision": "stored_only",
+          "witness": [
+            "1/2",
+            "1/2"
+          ],
+          "rival_mixture": {
+            "ss_opm": "1"
+          }
+        },
+        "ss_opm": {
+          "gap": "33/10000",
+          "classification": "unique_possible",
+          "precision": "stored_only",
+          "witness": [
+            "1/2",
+            "1/2"
+          ],
+          "rival_mixture": {
+            "senkin_tmp": "1"
+          }
+        }
+      },
+      "scores_at_weights": {
+        "cellmapper_linear|cellmapper-cca": "12493/20000",
+        "cellmapper_linear|cellmapper-cca-hvg": "12589/20000",
+        "cellmapper_linear|cellmapper-cca-hvg-gauss": "13073/20000",
+        "cellmapper_linear|cellmapper-pca": "6469/10000",
+        "cellmapper_linear|cellmapper-pca-hvg": "13089/20000",
+        "cellmapper_linear|cellmapper-pca-hvg-gauss": "3383/5000",
+        "cellmapper_scvi|cellmapper_gauss_all_genes": "6697/10000",
+        "cellmapper_scvi|cellmapper_gauss_hvg": "6753/10000",
+        "cellmapper_scvi|cellmapper_gauss_hvg_log_cp10k": "3381/5000",
+        "cellmapper_scvi|cellmapper_hnoca_all_genes": "12881/20000",
+        "cellmapper_scvi|cellmapper_hnoca_hvg": "13121/20000",
+        "guanlab_dengkw_pm": "1383/2000",
+        "knnr_py": "13601/20000",
+        "knnr_r": "6637/10000",
+        "lm": "6133/10000",
+        "novel": "13613/20000",
+        "scipenn": "6519/10000",
+        "senkin_tmp": "7099/10000",
+        "simple_mlp": "267/400",
+        "ss_opm": "1783/2500"
+      },
+      "co_leaders": [
+        "ss_opm"
+      ],
+      "sizes": [
+        {
+          "k": 1,
+          "checked": 20,
+          "optimum_count": 1,
+          "menu": [
+            "ss_opm"
+          ],
+          "worst_retention_loss": "0",
+          "precision": "no_tolerance"
+        }
+      ]
+    }
+  ]
+}
